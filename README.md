@@ -62,8 +62,8 @@ Final presentation before evaluation committee
 
 
 
-Tech Stack
-
+Tech Stack 
+We made a prototype using google stitch but for technical means included in the technical offer we have:
 TechnologyUsageFlutter / DartMobile interface developmentREST APIClient-server communicationPostgreSQLRelational database
 
 
